@@ -1,8 +1,8 @@
 # Indian Finance Academy — films
 
-Source code, storyboards and production assets for three films from
-[**Indian Finance Academy**](https://www.youtube.com/@IndianFinanceAcademy), a finance-documentary
-YouTube channel. Every frame is animated programmatically — React and TypeScript on
+Source code, storyboards and production assets for three films published on
+[**Indian Consumer School’s YouTube channel**](https://www.youtube.com/@IndianConsumerAcademy).
+The production archive uses the Indian Finance Academy name. Every frame is animated programmatically with React and TypeScript on
 [Remotion](https://www.remotion.dev), with FFmpeg for encoding and muxing. Each film is a program
 whose clock is its narration.
 
