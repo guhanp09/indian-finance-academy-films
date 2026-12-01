@@ -124,4 +124,4 @@ published — timing files, cues, audio mixes — is committed.
 
 ---
 
-© 2026 Indian Finance Academy. Shared as a portfolio of work; all rights reserved.
+© Indian Finance Academy. Shared as a portfolio of work; all rights reserved.
